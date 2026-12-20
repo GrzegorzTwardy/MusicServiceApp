@@ -1,0 +1,10 @@
+MusicServiceApi/audio/
+MusicServiceApi/temp/
+MusicServiceApi/bin/
+MusicServiceApi/obj/
+MusicServiceApi/TrackEndpoints.http
+MusicServiceApi/AuthEndpoints.http
+backup/
+nauka/
+.vscode/
+TODO.txt
