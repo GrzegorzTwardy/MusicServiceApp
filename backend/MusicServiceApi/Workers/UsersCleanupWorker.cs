@@ -35,8 +35,6 @@ public sealed class UsersCleanupWorker : BackgroundService
                 await AnonymizeExpiredUserAccountsAsync(stoppingToken);
                 await timer.WaitForNextTickAsync(stoppingToken);
             }
-
-
         }
         catch (OperationCanceledException) when (stoppingToken.IsCancellationRequested)
         {

@@ -22,7 +22,13 @@ public class Track
     public int? DurationMs { get; set; } // has to be nullable due to 2 part upload
     public string? MimeType { get; set; } // has to be nullable due to 2 part upload
     public TrackStatus Status { get; set; } = TrackStatus.PendingUpload;
-    public User Owner { get; set; } = null!; // nav property 
+    public LicenseType LicenseType { get; set; }
+    public SaleStatus SaleStatus { get; set; }
+    public int? ReservedByUserId { get; set; }
+    public DateTime? ReservationExpiresAt { get; set; }
+
+    public User Owner
+    { get; set; } = null!; // nav property 
     public ICollection<Genre> Genres { get; set; } = new List<Genre>();
 }
 
